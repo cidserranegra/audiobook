@@ -1,0 +1,613 @@
+{
+  "@context": [
+    "https://schema.org",
+    "https://www.w3.org/ns/pub-context"
+  ],
+  "conformsTo": "https://www.w3.org/TR/audiobooks/",
+  "type": "Audiobook",
+  "id": "AUTO-UID-5211478375524959128",
+  "name": "Cid Serra Negra - 100 Anos Do Artista Que Levou O Saci Para A Igreja",
+  "author": "HENRIQUE VIEIRA FILHO",
+  "readBy": "henri",
+  "publisher": "Sociedade Das Artes",
+  "inLanguage": "pt-BR",
+  "datePublished": "2025-04-28",
+  "duration": "PT9656S",
+  "accessibilityFeature": [
+    "readingOrder",
+    "tableOfContents"
+  ],
+  "accessibilitySummary": "This is an audio book with table of contents.",
+  "accessMode": [
+    "textual",
+    "auditory"
+  ],
+  "accessModeSufficient": [
+    {
+      "type": "ItemList",
+      "itemListElement": [
+        "auditory"
+      ],
+      "description": "All content in audio"
+    }
+  ],
+  "resources": [
+    {
+      "rel": "cover",
+      "url": "cover.html",
+      "encodingFormat": "text/html",
+      "name": "Cover"
+    },
+    {
+      "rel": "contents",
+      "url": "index.html",
+      "encodingFormat": "text/html"
+    }
+  ],
+  "readingOrder": [
+    {
+      "url": "aud0001.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT6S",
+      "name": "Cid Serra Negra - 100 Anos Do Artista Que Levou O Saci Para A Igreja"
+    },
+    {
+      "url": "aud0002.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT61S",
+      "name": "  Sinopse"
+    },
+    {
+      "url": "aud0003.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT82S",
+      "name": "Nota do Audiodescritor"
+    },
+    {
+      "url": "aud0004.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT80S",
+      "name": "  Introdução"
+    },
+    {
+      "url": "aud0005.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT252S",
+      "name": "  Sobre O Artista Cid"
+    },
+    {
+      "url": "aud0006.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT148S",
+      "name": "  São Francisco by Cid Serra Negra: Edição ILIMITADA  "
+    },
+    {
+      "url": "aud0007.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT468S",
+      "name": "  A Arte De Falsificar Arte"
+    },
+    {
+      "url": "aud0008.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT338S",
+      "name": "  Catálogo Raisonné"
+    },
+    {
+      "url": "aud0009.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT89S",
+      "name": "Menino e Cavalinho"
+    },
+    {
+      "url": "aud0010.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT101S",
+      "name": "São Francisco e as pombas"
+    },
+    {
+      "url": "aud0011.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT71S",
+      "name": "  Raisonné - Cid Serra Negra"
+    },
+    {
+      "url": "aud0012.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT118S",
+      "name": "São Francisco"
+    },
+    {
+      "url": "aud0013.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT137S",
+      "name": "Escada De Jacó"
+    },
+    {
+      "url": "aud0014.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT127S",
+      "name": "Ceia de Emaús"
+    },
+    {
+      "url": "aud0015.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT145S",
+      "name": "Rei Salomão"
+    },
+    {
+      "url": "aud0016.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT166S",
+      "name": "Salomão e Sabá"
+    },
+    {
+      "url": "aud0017.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT129S",
+      "name": "Vaso de Flores"
+    },
+    {
+      "url": "aud0018.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT102S",
+      "name": "Janelas"
+    },
+    {
+      "url": "aud0019.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT102S",
+      "name": "Vaso Com Girassóis"
+    },
+    {
+      "url": "aud0020.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT75S",
+      "name": "São Francisco e Flores"
+    },
+    {
+      "url": "aud0021.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT128S",
+      "name": "A Anunciação"
+    },
+    {
+      "url": "aud0022.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT116S",
+      "name": "Criança Folclórica"
+    },
+    {
+      "url": "aud0023.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT72S",
+      "name": "Flores - Rosas"
+    },
+    {
+      "url": "aud0024.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT88S",
+      "name": "São Francisco e Pombas Vermelhas"
+    },
+    {
+      "url": "aud0025.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT74S",
+      "name": "São Francisco em meia Lua"
+    },
+    {
+      "url": "aud0026.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT124S",
+      "name": "Cristo e Madalena"
+    },
+    {
+      "url": "aud0027.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT74S",
+      "name": "Santa Bárbara"
+    },
+    {
+      "url": "aud0028.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT134S",
+      "name": "Madona E O Menino"
+    },
+    {
+      "url": "aud0029.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT84S",
+      "name": "Maternidade"
+    },
+    {
+      "url": "aud0030.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT68S",
+      "name": "Pomba"
+    },
+    {
+      "url": "aud0031.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT88S",
+      "name": "Vaso Com Flores"
+    },
+    {
+      "url": "aud0032.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT73S",
+      "name": "Cristo"
+    },
+    {
+      "url": "aud0033.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT64S",
+      "name": "Elias Subindo Aos Céus"
+    },
+    {
+      "url": "aud0034.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT108S",
+      "name": "Irmão Sol"
+    },
+    {
+      "url": "aud0035.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT66S",
+      "name": "Vaso Com Flores  Azuis"
+    },
+    {
+      "url": "aud0036.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT97S",
+      "name": "São Francisco no lago com lótus"
+    },
+    {
+      "url": "aud0037.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT61S",
+      "name": "Vaso com flores em fundo verde"
+    },
+    {
+      "url": "aud0038.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT98S",
+      "name": "Anjo em madeira"
+    },
+    {
+      "url": "aud0039.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT87S",
+      "name": "Vaso com girassóis"
+    },
+    {
+      "url": "aud0040.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT130S",
+      "name": "Vaso azulado com flores brancas"
+    },
+    {
+      "url": "aud0041.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT80S",
+      "name": "Flores vibrantes"
+    },
+    {
+      "url": "aud0042.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT94S",
+      "name": "Arranjo floral em fundo preto"
+    },
+    {
+      "url": "aud0043.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT65S",
+      "name": "Flores em fundo de tijolos"
+    },
+    {
+      "url": "aud0044.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT70S",
+      "name": "Vaso com flores caídas à frente"
+    },
+    {
+      "url": "aud0045.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT48S",
+      "name": "Flores azuis em vaso rosa"
+    },
+    {
+      "url": "aud0046.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT101S",
+      "name": "Flores - Margaridas"
+    },
+    {
+      "url": "aud0047.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT87S",
+      "name": "Girassóis"
+    },
+    {
+      "url": "aud0048.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT60S",
+      "name": "Cristo e os girassóis"
+    },
+    {
+      "url": "aud0049.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT105S",
+      "name": "Criança Negra Dançando"
+    },
+    {
+      "url": "aud0050.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT98S",
+      "name": "Anunciação"
+    },
+    {
+      "url": "aud0051.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT99S",
+      "name": "Menino e Pássaro"
+    },
+    {
+      "url": "aud0052.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT92S",
+      "name": "Flores - Lírios do Vale"
+    },
+    {
+      "url": "aud0053.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT98S",
+      "name": "Crisântemos"
+    },
+    {
+      "url": "aud0054.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT60S",
+      "name": "Flores em Vaso Redondo"
+    },
+    {
+      "url": "aud0055.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT57S",
+      "name": "Flores e Libélula"
+    },
+    {
+      "url": "aud0056.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT109S",
+      "name": "Pastor"
+    },
+    {
+      "url": "aud0057.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT108S",
+      "name": "Pomba - Espírito Santo"
+    },
+    {
+      "url": "aud0058.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT68S",
+      "name": "Flores Vermelhas e Brancas"
+    },
+    {
+      "url": "aud0059.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT122S",
+      "name": "Noite Feliz"
+    },
+    {
+      "url": "aud0060.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT49S",
+      "name": "Igreja de São Benedito em Serra Negra / SP - Obras de Cid Serra Negra"
+    },
+    {
+      "url": "aud0061.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT35S",
+      "name": "Via Sacra"
+    },
+    {
+      "url": "aud0062.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT96S",
+      "name": "Etapas 1 e 2 da Via Sacra"
+    },
+    {
+      "url": "aud0063.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT127S",
+      "name": "Etapas 3, 4 e 5 da Via Sacra"
+    },
+    {
+      "url": "aud0064.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT118S",
+      "name": "Etapas 6 e 7 da Via Sacra"
+    },
+    {
+      "url": "aud0065.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT113S",
+      "name": "Etapas 8 e 9 da Via Sacra"
+    },
+    {
+      "url": "aud0066.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT202S",
+      "name": "Etapas 10, 11 e 12 da Via Sacra"
+    },
+    {
+      "url": "aud0067.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT132S",
+      "name": "Etapas 13 e 14 da Via Sacra"
+    },
+    {
+      "url": "aud0068.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT21S",
+      "name": "Outras Obras Sacras De Cid Serra Negra na Igreja"
+    },
+    {
+      "url": "aud0069.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT100S",
+      "name": "Santa Clara e São Francisco"
+    },
+    {
+      "url": "aud0070.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT76S",
+      "name": "São Domingos"
+    },
+    {
+      "url": "aud0071.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT67S",
+      "name": "Santa"
+    },
+    {
+      "url": "aud0072.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT117S",
+      "name": "Crucificação"
+    },
+    {
+      "url": "aud0073.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT75S",
+      "name": "A Anunciação a Santa Ana"
+    },
+    {
+      "url": "aud0074.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT73S",
+      "name": "Festa"
+    },
+    {
+      "url": "aud0075.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT84S",
+      "name": "Batismo"
+    },
+    {
+      "url": "aud0076.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT22S",
+      "name": "O Altar"
+    },
+    {
+      "url": "aud0077.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT61S",
+      "name": "Querubim Negro"
+    },
+    {
+      "url": "aud0078.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT49S",
+      "name": "Anjo Negro"
+    },
+    {
+      "url": "aud0079.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT71S",
+      "name": "Anjo Asiático"
+    },
+    {
+      "url": "aud0080.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT29S",
+      "name": "O Teto"
+    },
+    {
+      "url": "aud0081.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT51S",
+      "name": "Anjo Saci"
+    },
+    {
+      "url": "aud0082.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT64S",
+      "name": "Anjo Indígena"
+    },
+    {
+      "url": "aud0083.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT28S",
+      "name": "Igreja de São Francisco "
+    },
+    {
+      "url": "aud0084.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT80S",
+      "name": "São Francisco Em Seu Trânsito"
+    },
+    {
+      "url": "aud0085.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT75S",
+      "name": "Anunciação à Virgem Maria"
+    },
+    {
+      "url": "aud0086.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT65S",
+      "name": "Anjo Voando 1"
+    },
+    {
+      "url": "aud0087.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT69S",
+      "name": "Anjo Voando 2"
+    },
+    {
+      "url": "aud0088.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT86S",
+      "name": "Anjo Rosa"
+    },
+    {
+      "url": "aud0089.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT86S",
+      "name": "Anjo Azul"
+    },
+    {
+      "url": "aud0090.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT94S",
+      "name": "Imaculada Conceição"
+    },
+    {
+      "url": "aud0091.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT238S",
+      "name": "Via Sacra em Painéis de Madeira Nobre Torneada"
+    },
+    {
+      "url": "aud0092.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT255S",
+      "name": "  Documentando Cid Serra Negra"
+    },
+    {
+      "url": "aud0093.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT236S",
+      "name": "Encerramento: O Universo de Cid em Curta Metragem e Música"
+    },
+    {
+      "url": "aud0094.mp3",
+      "encodingFormat": "audio/mpeg",
+      "duration": "PT260S",
+      "name": "Henrique Vieira Filho"
+    }
+  ]
+}
